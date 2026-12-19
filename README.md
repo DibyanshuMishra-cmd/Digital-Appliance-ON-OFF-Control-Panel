@@ -124,16 +124,9 @@ shrike.flash("FPGA_bitstream_MCU.bin")
 Do not run this script using desktop CPython or install an unrelated shrike package from pip. The custom board firmware supplies the library.
 8. Connect and test the hardware
 Disconnect power before wiring. Connect three switches to the assigned input GPIOs with pull-ups to 3.3 V and switching to ground. Connect each LED to its assigned output through a 330 ohm current-limiting resistor, with common ground. Follow the project circuit diagram. Reconnect power and check all eight combinations.
-Electrical inputs sw1 sw2 sw3	Expected LED outputs led1 led2 led3
-000	111
-001	110
-010	101
-011	100
-100	011
-101	010
-110	001
-111	000
-Here 0 at a switch input means grounded/active; 1 at an LED output means ON. See hardware_photos/ for the eight prototype photographs.
+Electrical inputs sw1 sw2 sw3 -	Respective LED outputs led1 led2 led3
+<img width="711" height="362" alt="image" src="https://github.com/user-attachments/assets/d7b6d7fb-4f34-4f78-a2f1-f940d3b2c64c" />
+When a switch is on, it connects its pin to ground. The pin reads 0. When a switch is off, a pull-up resistor keeps the pin at 1. The FPGA flips each input. So a switch on gives an LED on. The three channels work on their own. Three switches give eight possible states.
 Simulation (Icarus Verilog and GTKWave)
 From the repository root, with Icarus Verilog installed:
 iverilog -g2012 -s appliance_panel_tb -o panel.vvp src/main.v testbench/appliance_panel_tb.v
