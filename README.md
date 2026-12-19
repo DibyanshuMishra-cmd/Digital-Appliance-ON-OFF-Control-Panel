@@ -45,6 +45,7 @@ Block diagram
 <img width="1500" height="820" alt="image" src="https://github.com/user-attachments/assets/fec70775-f7fa-4e32-9128-52aad51f62ad" />
 
 Circuit diagram
+<img width="1589" height="656" alt="image" src="https://github.com/user-attachments/assets/612197a3-d927-4e0f-8e84-1e2148195ac8" />
 
 Repository contents
 - main.py — MicroPython FPGA loader.
