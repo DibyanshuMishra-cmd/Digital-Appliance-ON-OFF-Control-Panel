@@ -42,6 +42,7 @@ USB-C data cable	Power and programming
 Important: Use 3.3 V logic and common ground. Verify actual connections against the conceptual circuit diagram before powering.
 
 Block diagram
+<img width="1500" height="820" alt="image" src="https://github.com/user-attachments/assets/fec70775-f7fa-4e32-9128-52aad51f62ad" />
 
 Circuit diagram
 
