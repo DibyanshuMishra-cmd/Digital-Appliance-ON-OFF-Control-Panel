@@ -144,6 +144,7 @@ Do not run this script using desktop CPython or install an unrelated shrike pack
 8. Connect and test the hardware
 Disconnect power before wiring. Connect three switches to the assigned input GPIOs with pull-ups to 3.3 V and switching to ground. Connect each LED to its assigned output through a 330 ohm current-limiting resistor, with common ground. Follow the project circuit diagram. Reconnect power and check all eight combinations.
 Electrical inputs sw1 sw2 sw3 -	Respective LED outputs led1 led2 led3.
+
 When a switch is on, it connects its pin to ground. The pin reads 0. When a switch is off, a pull-up resistor keeps the pin at 1. The FPGA flips each input. So a switch on gives an LED on. The three channels work on their own. Three switches give eight possible states.
 
 <img width="711" height="362" alt="image" src="https://github.com/user-attachments/assets/d7b6d7fb-4f34-4f78-a2f1-f940d3b2c64c" />
