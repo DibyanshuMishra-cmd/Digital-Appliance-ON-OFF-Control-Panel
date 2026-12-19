@@ -139,11 +139,19 @@ When a switch is on, it connects its pin to ground. The pin reads 0. When a swit
 <img width="711" height="362" alt="image" src="https://github.com/user-attachments/assets/d7b6d7fb-4f34-4f78-a2f1-f940d3b2c64c" />
 
 Simulation (Icarus Verilog and GTKWave)
+
 From the repository root, with Icarus Verilog installed:
+
 iverilog -g2012 -s appliance_panel_tb -o panel.vvp src/main.v testbench/appliance_panel_tb.v
+
 vvp panel.vvp
+
 gtkwave panel.vcd
-The testbench stops on a mismatch. Electrical inputs 000 produce LED outputs 111; inputs 111 produce outputs 000. The included waveform is expected behaviour, not an actual simulation capture. The testbench has not been executed in the packaging environment.
+
+The testbench stops on a mismatch. 
+Electrical inputs 000 produce LED outputs 111; inputs 111 produce outputs 000. 
+The included waveform is expected behaviour, not an actual simulation capture. 
+The testbench has not been executed in the packaging environment.
 
 Firmware and generated-file status
 Before programming and submission
