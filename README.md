@@ -1,5 +1,5 @@
-Digital Appliance ON/OFF Control Panel
-Group 8 | CSE 2596 – FPGA Programming for IoT | Siksha ‘O’ Anusandhan
+DIGITAL APPLIANCE ON/OFF CONTROL PANEL
+Group 8 | CSE 2596 – FPGA Programming for IoT | Third Semester 
 
 Platform: Vicharak Shrike Lite · HDL: Verilog · Design: Combinational logic
 A three-channel FPGA prototype demonstrating independent digital appliance ON/OFF control using physical switches and LEDs.
