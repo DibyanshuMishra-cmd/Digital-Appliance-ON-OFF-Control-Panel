@@ -13,14 +13,17 @@ Contents
 - Simulation
 - Firmware and generated-file status
 - GitHub submission
+
 Team
 - Adarsh Kumar Tiwary — Group Leader
 - Dibyanshu Mishra — Team Member
 - Ayushman Samanta — Team Member
 - Kumar Sanchit — Team Member
+
 Faculty mentors
 - Dr. Biswaranjan Swain
 - Dr. Anindita Chakraborty
+
 Objective and operation
 - Objective: Independently control three LEDs representing appliances using three slide switches.
 - Input logic: Active-low switch inputs.
@@ -28,6 +31,7 @@ Objective and operation
 - RTL equations: led1 = ~sw1, led2 = ~sw2, led3 = ~sw3.
 - Output enables: Held high throughout operation.
 - Clock: Not required for this combinational design.
+
 Scope: This prototype does not directly switch mains appliances or provide internet connectivity.
 
 Hardware
@@ -39,6 +43,7 @@ Vicharak Shrike Lite	FPGA logic and RP2040 programming interface
 330 Ω LED resistors	Current limiting
 Breadboard and jumper wires	Prototype connections
 USB-C data cable	Power and programming
+
 Important: Use 3.3 V logic and common ground. Verify actual connections against the conceptual circuit diagram before powering.
 
 Block diagram
@@ -56,13 +61,14 @@ Repository contents
 - fpga_project/: original report screenshots and instructions for adding native project files.
 - diagrams/: block diagram, circuit and board pinout.
 - simulation/: expected waveform and truth table.
-- hardware_photos/: eight original photographs.
+
 Complete step-by-step implementation
 Workflow: Tool setup → Verilog synthesis → I/O mapping → Bitstream generation → Firmware setup → FPGA programming → Hardware testing
 1. Install the development tools (Windows)
 - Open the official Shrike repository and follow its Documentation and Pinouts links.
 - Install Renesas Go Configure Software Hub (ForgeFPGA Workshop) and Thonny IDE.
 - Refer to the board pinout in diagrams/board_pinout.png. GPIO signals are 3.3 V compatible.
+
 2. Create the FPGA project
 3. Open Go Configure Software Hub and select Start new project.
 4. Search for bb and select SLG47910V (Rev BB), as shown in the supplied procedure. Confirm the part matches your board.
@@ -72,17 +78,20 @@ Workflow: Tool setup → Verilog synthesis → I/O mapping → Bitstream generat
 8. Open the main Verilog source and insert the contents of src/main.v. Set appliance_panel as the top module.
 9. Save and click Synthesize. Check the synthesis log and resolve errors.
 10. Assign GPIO pins in I/O Planner
+
 Open I/O Planner and use the following project-specific assignments (from the project repository). Verify them against the actual board project before generating the bitstream.
+
 FPGA function	Package pin	RTL port	Setting
-GPIO7_IN	20	sw1	Input, pull-up
-GPIO0_IN	13	sw2	Input, pull-up
-GPIO12_IN	3	sw3	Input, pull-up
-GPIO1_OUT	14	led1	Output
-GPIO1_OE	14	led1_en	Output enable
-GPIO18_OUT	9	led2	Output
-GPIO18_OE	9	led2_en	Output enable
-GPIO15_OUT	6	led3	Output
-GPIO15_OE	6	led3_en	Output enable
+GPIO7_IN	[PIN 20]	sw1	Input, pull-up
+GPIO0_IN	[PIN 13]	sw2	Input, pull-up
+GPIO12_IN	[PIN 3]	sw3	Input, pull-up
+GPIO1_OUT	[PIN 14]	led1	Output
+GPIO1_OE	[PIN 14]	led1_en	Output enable
+GPIO18_OUT [PIN 9]	led2	Output
+GPIO18_OE	[PIN 9]	led2_en	Output enable
+GPIO15_OUT	[PIN 6]	led3	Output
+GPIO15_OE	[PIN 6]	led3_en	Output enable
+
 The output-enable ports are held high by the Verilog code. The switch inputs are active-low. Use the pull-up setting and/or the documented external pull-up wiring. See constraints/gpio_pins.csv and all four files in fpga_project/io_planner_screenshots/.
 
 The XDC file is a reference template only; native ForgeFPGA pin assignments are made in I/O Planner.
