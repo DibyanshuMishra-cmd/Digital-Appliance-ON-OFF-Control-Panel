@@ -1,0 +1,7 @@
+RTL signal,ForgeFPGA GPIO,Package pin (report),Direction
+sw1,FPGA_IO7,20,input
+sw2,FPGA_IO0,13,input
+sw3,FPGA_IO12,3,input
+led1,FPGA_IO1,14,output
+led2,FPGA_IO18,9,output
+led3,FPGA_IO15,6,output

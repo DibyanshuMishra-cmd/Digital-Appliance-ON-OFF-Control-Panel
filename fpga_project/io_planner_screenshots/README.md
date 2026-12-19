@@ -1,0 +1,1 @@
+Original I/O Planner images recovered from Group 8 reports. Four embedded image files represent two visually similar views in PNG and JPEG versions; not four independently verified configurations. No screenshots fabricated.
