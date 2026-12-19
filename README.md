@@ -142,7 +142,7 @@ gtkwave panel.vcd
 The testbench stops on a mismatch. Electrical inputs 000 produce LED outputs 111; inputs 111 produce outputs 000. The included waveform is expected behaviour, not an actual simulation capture. The testbench has not been executed in the packaging environment.
 
 Firmware and generated-file status
-📌 Before programming and submission
+Before programming and submission
 - main.py is included and uses the exact MCU bitstream filename.
 - The custom UF2 firmware is available from the official release link above; no firmware binary is bundled.
 - The genuine FPGA_bitstream_MCU.bin and native ForgeFPGA project were not supplied. Generate or recover them from the actual project before programming and final submission. No placeholder binary is provided.
