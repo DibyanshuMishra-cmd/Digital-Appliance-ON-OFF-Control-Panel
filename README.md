@@ -61,6 +61,7 @@ Repository contents
 - fpga_project/: original report screenshots and instructions for adding native project files.
 - diagrams/: block diagram, circuit and board pinout.
 - simulation/: expected waveform and truth table.
+- hardware_photos/: eight original photographs.
 
 Complete step-by-step implementation
 Workflow: Tool setup → Verilog synthesis → I/O mapping → Bitstream generation → Firmware setup → FPGA programming → Hardware testing
