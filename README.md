@@ -95,15 +95,25 @@ GPIO15_OE	[PIN 6]	led3_en	Output enable
 The output-enable ports are held high by the Verilog code. The switch inputs are active-low. Use the pull-up setting and/or the documented external pull-up wiring. See constraints/gpio_pins.csv and all four files in fpga_project/io_planner_screenshots/.
 
 The XDC file is a reference template only; native ForgeFPGA pin assignments are made in I/O Planner.
-4. Generate the FPGA bitstream
-5. Save the project and click Generate Bitstream.
-6. Inspect the build log. This combinational design does not use a clock; review clock-related warnings in that context, but do not ignore actual errors.
-7. Open the generated project folder, typically fpga/build/bitstream/.
-8. Locate FPGA_bitstream_MCU.bin. Use this MCU-format binary, not the FLASH_MEM or OTP variant.
-9. Keep the filename unchanged to match main.py.
-10. Copy the genuine generated binary into the repository root alongside main.py and retain the native FPGA project files under fpga_project/.
-11. Install Shrike Lite MicroPython firmware (first-time setup)
+
+ Generate the FPGA bitstream
+ 
+ Save the project and click Generate Bitstream.
+ 
+ Inspect the build log. This combinational design does not use a clock; review clock-related warnings in that context, but do not ignore actual errors.
+ 
+ Open the generated project folder, typically fpga/build/bitstream/.
+ 
+ Locate FPGA_bitstream_MCU.bin. Use this MCU-format binary, not the FLASH_MEM or OTP variant.
+ 
+ Keep the filename unchanged to match main.py.
+ 
+ Copy the genuine generated binary into the repository root alongside main.py and retain the native FPGA project files under fpga_project/.
+ 
+ Install Shrike Lite MicroPython firmware (first-time setup)
+ 
 Firmware is the software running on the RP2040 microcontroller. It provides the built-in shrike library used to transfer the FPGA configuration to the Renesas FPGA.
+
 File	Function
 shrike-lite-micropython.uf2	Installs custom MicroPython firmware on RP2040
 FPGA_bitstream_MCU.bin	Contains the generated FPGA configuration
